@@ -10,11 +10,11 @@ export default function Footer() {
           {/* Brand Info */}
           <div className="col-span-1 lg:col-span-1 flex flex-col">
             <Link href="/" className="inline-block mb-6 relative w-fit pb-1">
-              <Image 
-                src="/assets/logo.jpeg" 
-                alt="A1 Education Logo" 
-                width={250} 
-                height={250} 
+              <Image
+                src="/assets/logo.jpeg"
+                alt="A1 Education Logo"
+                width={250}
+                height={250}
                 className="w-auto h-20 sm:h-24 object-contain mix-blend-screen grayscale invert brightness-200 contrast-200"
               />
             </Link>
@@ -77,7 +77,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center space-x-4">
                 <Mail className="w-6 h-6 text-gold flex-shrink-0" />
-                <a href="mailto:info@a1education.com" className="text-gray-300 font-medium hover:text-gold transition-colors">info@a1education.com</a>
+                <a href="mailto:a1educationofficial.com" className="text-gray-300 font-medium hover:text-gold transition-colors">a1educationofficial@gmail.com</a>
               </li>
             </ul>
           </div>
